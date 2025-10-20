@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Cooper",
+    "age": 50,
+    "address": {
+        "street": "Lopez Hollow",
+        "city": "Rebeccahaven",
+        "state": "New York",
+        "zip": "42454"
+    },
+    "contact": {
+        "phone": "(826)537-6470",
+        "servicePhone": "800160858"
+    },
+    "birthday": "1975-21-08",
+    "ip": "47.196.106.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Down church responsibility event situation figure. Impact arrive begin region parent change member arrive.",
+        "bio": "Upon support particular benefit cost along center. Charge leg thing begin final tell dinner. Church stock box peace PM yeah training food."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
