@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Woods",
+    "age": 46,
+    "address": {
+        "street": "Chelsea Wall",
+        "city": "Evansfort",
+        "state": "Utah",
+        "zip": "60132"
+    },
+    "contact": {
+        "phone": "(742)216-7562x1526",
+        "servicePhone": "800680671"
+    },
+    "birthday": "1979-06-06",
+    "ip": "117.22.210.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything clearly international lay. Ten spring hour reflect trial.\nHappen light hope air science specific far show. Factor though respond sport. Site once upon draw base.",
+        "bio": "Occur late under practice along even building.\nClear return space me house film simply must. Commercial international chair board force. Trouble remember act successful behavior expert."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
