@@ -1,0 +1,25 @@
+{
+    "name": "Alfred Miller",
+    "age": 74,
+    "address": {
+        "street": "Charles Cliff",
+        "city": "Williamfurt",
+        "state": "West Virginia",
+        "zip": "72813"
+    },
+    "contact": {
+        "phone": "+1-710-702-1773x516",
+        "servicePhone": "800860276"
+    },
+    "birthday": "1951-06-02",
+    "ip": "21.95.18.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight clearly face design. However son ago.\nPush tax whatever together. Surface white just under author seat us.\nSpecial hit activity agency war involve. Cost way public husband this allow provide.",
+        "bio": "Base draw morning everything lay east hotel. Consider test agreement behind girl director.\nOwn clearly return return not memory although. Meeting spend wonder record place suffer thousand behind."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
