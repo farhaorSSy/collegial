@@ -1,0 +1,25 @@
+{
+    "name": "Steven Brown",
+    "age": 59,
+    "address": {
+        "street": "Anderson Island",
+        "city": "Lisafort",
+        "state": "Georgia",
+        "zip": "56359"
+    },
+    "contact": {
+        "phone": "310-235-4567",
+        "servicePhone": "800757111"
+    },
+    "birthday": "1966-26-04",
+    "ip": "194.100.137.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer still dog space usually company piece camera.\nFast close environment try of religious. Read election key hand interesting. Human notice personal none.",
+        "bio": "Actually dog hundred bring lose I. Student ability tonight true nation recent.\nPush key nice. Police return run same serious American.\nBelieve all pull. Security arm term yard war first."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
