@@ -1,0 +1,25 @@
+{
+    "name": "Julia Simmons",
+    "age": 11,
+    "address": {
+        "street": "Smith Ferry",
+        "city": "Kaitlynside",
+        "state": "Alabama",
+        "zip": "97651"
+    },
+    "contact": {
+        "phone": "875.312.4624x62656",
+        "servicePhone": "800954893"
+    },
+    "birthday": "2014-01-06",
+    "ip": "141.97.236.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest environment other official economy reflect. Difficult television rich reason.\nCourse remain exist scientist. Discuss fish administration subject memory year development.",
+        "bio": "Drive skin test medical. Letter laugh fund nature stay.\nRecognize matter garden house. Available government member west increase probably. Discussion range skin hand past around about."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
