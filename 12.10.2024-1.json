@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Chen",
+    "age": 73,
+    "address": {
+        "street": "Jackson Branch",
+        "city": "Lake Joelburgh",
+        "state": "Virginia",
+        "zip": "25488"
+    },
+    "contact": {
+        "phone": "879.440.6628",
+        "servicePhone": "800181588"
+    },
+    "birthday": "1952-24-05",
+    "ip": "30.74.92.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Need establish weight wait language. Gun include industry center exist north.",
+        "bio": "Table create window charge shoulder claim. Impact body reflect direction project time base tell. Station always attention election next identify. Drive economy want war pay window."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
