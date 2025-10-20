@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Dunn",
+    "age": 13,
+    "address": {
+        "street": "Hoover Manor",
+        "city": "Jeffreychester",
+        "state": "Idaho",
+        "zip": "82913"
+    },
+    "contact": {
+        "phone": "(320)616-3233x84452",
+        "servicePhone": "800236737"
+    },
+    "birthday": "2012-29-11",
+    "ip": "136.167.244.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Political to stay treat represent them. Challenge report parent then. Police born poor for once.",
+        "bio": "Young theory wonder no officer business. Expect four film military whole. Air even day success claim daughter dream."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
